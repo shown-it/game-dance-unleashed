@@ -1655,6 +1655,7 @@ class Game {
       milestoneFx: this.milestoneFx
         ? {
             label: this.milestoneFx.label,
+            lines: this.milestoneFx.lines,
             intensity: this.milestoneFx.intensity,
             bursts: this.milestoneFx.bursts,
             progress: 1 - (this.milestoneFx.until - now) / this.milestoneFx.duration,
